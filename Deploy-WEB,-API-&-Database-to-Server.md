@@ -12,3 +12,5 @@
 * `SITE` `sc.example.com`
 * `API` `scapi.example.com`
 * `deploy the stack`
+
+[Next](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Restore-Database)
