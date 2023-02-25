@@ -63,6 +63,15 @@ Now Save and exit
 * Past the following Coder from [here](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Dockerfile-For-API)
 * Save & Exit
 
+## Create Dockerignore file for API
+
+**Make sure to file name should be like this `.dockerignore`**
+
+* `touch .dockerignore`
+* `nano .dockerignore`
+* Past the following Coder from [here](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Dockerignone-For-API)
+* Save & Exit
+
 ## Create Docker Image For our Application
 
 **To Create Docker Image Enter the Root Directory of our Application and Run This Command**
