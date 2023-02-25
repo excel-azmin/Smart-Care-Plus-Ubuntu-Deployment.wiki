@@ -1,1 +1,11 @@
-Welcome to the Smart-Care-Plus-Ubuntu-Deployment wiki!
+
+# Complete Following Process Step by Step to deploy the `Smart Care` Apps into `Ubuntu Server` using `Docker Swarm Rocks`
+
+* [Add A Record](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Add-A-Record)
+* [Docker Swarm Setup](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Docker-Swarm-Setup)
+* [Traefik Setup](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Traefik-Setup)
+* [Portainer Setup](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Portainer-Setup)
+* [Configure Project API Part](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Configure-Project-API)
+* [Configure Project WEB Part](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Configure-Project-WEB)
+* [Publish App into Docker Hub](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Publish-App-into-Docker-Hub)
+* [Deploy WEB, API & Database to Server](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Deploy-WEB,-API-&-Database-to-Server)
