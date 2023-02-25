@@ -43,5 +43,5 @@ Get all its configurations automatically from Docker labels set in your stacks (
 * `docker stack ps traefik`
 
 
-[Next](#)
+[Next](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Portainer-Setup)
 
