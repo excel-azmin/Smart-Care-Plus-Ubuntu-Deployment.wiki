@@ -7,6 +7,6 @@ In your Domain's Zone Editor, add 'A' record with your public IP `{example: 142.
 * `sc.example.com`
 * `scapi.example.com`
 
-[Next](#)
+[Next](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Docker-Swarm-Setup)
 
 
