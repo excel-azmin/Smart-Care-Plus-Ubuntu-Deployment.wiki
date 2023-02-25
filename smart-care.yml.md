@@ -44,7 +44,7 @@ services:
         - traefik-public
         - sc-network   
     
-    tuso-web:
+    sc-web:
       image: {your yourser name}/sc-web:v0.0.1
       depends_on:
         - db
