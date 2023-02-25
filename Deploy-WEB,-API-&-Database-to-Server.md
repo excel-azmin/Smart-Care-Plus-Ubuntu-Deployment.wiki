@@ -11,12 +11,4 @@
 * **Use environment variable**
 * `SITE` `sc.example.com`
 * `API` `scapi.example.com`
-
-## Congratulations!! you have successfully done everything.
-
-* **Visit your domain `sc.example.com`**
-
-![image](https://user-images.githubusercontent.com/92359442/221344309-ecb3c26d-d1fe-4a4a-a013-73060e82ef26.png)
-
-
-## Thank you so much. Please leave a comment & if you find an issue I'm always open to solve.
+* `deploy the stack`
