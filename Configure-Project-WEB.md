@@ -27,3 +27,5 @@
 ## Now Create Docker Image for WEB
 
 * `docker build -t {Dockerhub Username}/sc-web:v0.0.1 --file .\Web\Dockerfile .`
+
+[Next](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Publish-App-into-Docker-Hub)
