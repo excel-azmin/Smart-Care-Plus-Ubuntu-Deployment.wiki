@@ -4,7 +4,7 @@ version: '3.7'
 services: 
   db: 
     image: postgres:14.1-alpine
-      restart: always 
+    restart: always 
     environment:
       - POSTGRES_USER=postgres
       - postgres=Excel-ASP@2022
