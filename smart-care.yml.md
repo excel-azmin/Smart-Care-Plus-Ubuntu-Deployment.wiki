@@ -1,6 +1,5 @@
 ```
 version: '3.7' 
- 
 services: 
   db: 
     image: postgres:14.1-alpine
@@ -14,9 +13,8 @@ services:
       - sc_data:/var/lib/postgresql/data
     networks:
       - sc-network
- 
-    sc-api:
-      image: {your yourser name}/sc-api:v0.0.1
+  sc-api:
+      image: excelazmin/smart-care-api:v1.0.0
       depends_on:
         - db
       environment:
@@ -43,9 +41,8 @@ services:
       networks:
         - traefik-public
         - sc-network   
-    
-    sc-web:
-      image: {your yourser name}/sc-web:v0.0.1
+  sc-web:
+      image: excelazmin/smart-care-web:v1.0.0
       depends_on:
         - db
         - sc-api
