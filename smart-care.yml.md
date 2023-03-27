@@ -6,7 +6,8 @@ services:
     restart: always 
     environment:
       - POSTGRES_USER=postgres
-      - postgres=Excel-ASP@2022
+      - POSTGRES_PASSWORD=Excel-ASP@2023
+      - POSTGRES_HOST_AUTH_METHOD=trust
     ports: 
       - "5432:5432"
     volumes:
