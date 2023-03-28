@@ -22,7 +22,7 @@ services:
         - DB_SERVER={Your Server IP}
         - DB_PORT=5432
         - DB_USER=postgres
-        - PASSWORD=Excel-ASP@2022
+        - PASSWORD=Excel-ASP@2023
         - DATABASE_NAME=SC+
       deploy:
         restart_policy:
