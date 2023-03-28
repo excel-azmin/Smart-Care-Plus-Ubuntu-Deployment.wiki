@@ -6,7 +6,7 @@
 
 **About Docker Swarm Mode**:
 
-[Docker](https://www.docker.com/) is a tool to build **containers**.[Docker](https://www.docker.com/) is a tool to build containers.
+[Docker](https://www.docker.com/) is a tool to build **containers**.
 
 [Docker Swarm Mode](https://docs.docker.com/engine/swarm/) is great to **deploy** your application stacks to **production**, in a **distributed cluster**, using the same files used by Docker Compose locally.
 
